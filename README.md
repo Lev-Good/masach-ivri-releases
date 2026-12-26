@@ -6,7 +6,9 @@
 
 ## [⬇ להורדת קובץ ההתקנה](https://github.com/Lev-Good/masach-ivri-releases/raw/main/MasachIvri-Setup.exe)
 
-גרסה 1.2.0, ‏25MB. ל‑Windows 10 (גרסה 2004 ומעלה) או Windows 11, ‏64 ביט.
+גרסה 1.3.0, ‏25MB. ל‑Windows 10 (גרסה 2004 ומעלה) או Windows 11, ‏64 ביט.
+
+[לסרטון הדגמה של 25 שניות](https://digital.levtov.uk/p/masach-ivri.html)
 
 ![חלון התוכנה](images/window-on.png)
 
@@ -17,6 +19,8 @@
 - **לא נוגעת בעברית:** טקסט שכבר בעברית נשאר כמו שהוא.
 - **שלוש צורות תצוגה:** כל המסך במקום המקור, רק מה שמתחת לעכבר, או כתוביות גדולות לסרטון.
 - **מילון אישי:** קובעים איך לתרגם מילה או שם, והתוכנה זוכרת.
+- **כתיבה באנגלית:** מסמנים טקסט שכתבתם בעברית, והוא מוחלף באנגלית. דורש חבילה קטנה, מתוך הלשונית "שפות".
+- **תרגום תמונה:** גוררים צילום מסך או תמונה לחלון ושומרים אותה בעברית.
 - **בחירת תוכנות:** תרגום בכל התוכנות, או רק באלה שרוצים.
 - **העתקת התרגום:** מסמנים אזור במסך, והעברית מועתקת להדבקה.
 - **עוד שפות, לפי בחירה:** רוסית, אוקראינית, צרפתית, ספרדית וגרמנית. מורידים מתוך התוכנה, בלשונית "שפות".
@@ -35,11 +39,12 @@
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd> | תרגום אזור מסוים |
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> | העתקת התרגום של אזור |
 | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd> | תיקון או דיווח על התרגום שמתחת לעכבר |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd> | הטקסט המסומן עובר מעברית לאנגלית |
 | <kbd>Ctrl</kbd> ימני, בהחזקה | הצצה למקור |
 
 ## שפות במחשב חסום
 
-אם ההורדה מתוך התוכנה נחסמת, מורידים כאן את הקובץ ובוחרים בתוכנה "התקנה מקובץ": [רוסית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/ru.zip), [אוקראינית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/uk.zip), [צרפתית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/fr.zip), [ספרדית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/es.zip), [גרמנית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/de.zip).
+אם ההורדה מתוך התוכנה נחסמת, מורידים כאן את הקובץ ובוחרים בתוכנה "התקנה מקובץ": [רוסית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/ru.zip), [אוקראינית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/uk.zip), [צרפתית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/fr.zip), [ספרדית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/es.zip), [גרמנית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/de.zip), [כתיבה מעברית לאנגלית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/he.zip).
 
 ## מה לא יתורגם
 
@@ -54,7 +59,7 @@
 <summary>בדיקה שהקובץ מקורי (SHA‑256)</summary>
 
 ```text
-83698ef13674e327ae48858e10039b2ee4d2cda10996ae95bd0ecfbbf3d8b93d
+e30a74ca2ebfba8ae1cc001648a472ea72cbe31227443fe50887f8171c60079a
 ```
 
 </details>
