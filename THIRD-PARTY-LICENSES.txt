@@ -20,6 +20,15 @@ This program includes the following third-party components.
 6. Fredoka typeface (embedded in the program as "Masach Display": a fixed weight and a subset of the letters)
    Copyright 2016 The Fredoka Project Authors. SIL Open Font License 1.1, see Fredoka-OFL.txt.
 
+7. PDFium 162.0.8230 (pdfium.dll), built by the pdfium-binaries project
+   (c) The PDFium Authors. Apache License 2.0 (parts under the BSD 3-Clause license). https://pdfium.googlesource.com/pdfium/
+   It includes FreeType, Little CMS, libjpeg-turbo, OpenJPEG, zlib, libpng, AGG and ICU, each under its own permissive license.
+   Portions of this software are copyright The FreeType Project (www.freetype.org). All rights reserved.
+   This software is based in part on the work of the Independent JPEG Group.
+
+8. Assistant typeface (inside the program as "Masach Doc": two weights and a subset of the letters; also embedded in the PDF files it writes)
+   Copyright 2020 The Assistant Project Authors. SIL Open Font License 1.1, see Assistant-OFL.txt.
+
 MIT License text:
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
 documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
