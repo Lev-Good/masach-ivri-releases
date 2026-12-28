@@ -29,6 +29,9 @@ This program includes the following third-party components.
 8. Assistant typeface (inside the program as "Masach Doc": two weights and a subset of the letters; also embedded in the PDF files it writes)
    Copyright 2020 The Assistant Project Authors. SIL Open Font License 1.1, see Assistant-OFL.txt.
 
+Optional language packs are not part of the installer. Each of them holds a LICENSES.txt of its own. The Yiddish pack contains a modified
+NLLB-200-distilled-1.3B, (c) Meta Platforms, Inc., Creative Commons Attribution-NonCommercial 4.0: for non-commercial use only.
+
 MIT License text:
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
 documentation files (the "Software"), to deal in the Software without restriction, including without limitation the

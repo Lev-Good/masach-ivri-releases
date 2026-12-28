@@ -21,11 +21,12 @@
 - **סרטים מהמחשב:** התרגום מוכן מראש ומופיע יחד עם המקור. הוא נלקח מקובץ כתוביות שליד הסרט, מכתוביות שבתוך הקובץ, או מכתוביות צרובות שנקראות ברקע.
 - **זיכרון למשחקים:** במשחקים שבחרתם, מה שכבר תורגם פעם מופיע מוקדם יותר.
 - **מילון אישי:** קובעים איך לתרגם מילה או שם, והתוכנה זוכרת.
-- **כתיבה באנגלית:** מסמנים טקסט שכתבתם בעברית, והוא מוחלף באנגלית. דורש חבילה קטנה, מתוך הלשונית "שפות".
+- **כתיבה באנגלית:** מסמנים טקסט שכתבתם בעברית, והוא מוחלף באנגלית. דורש חבילה קטנה, מתוך "שפות ומילון" ואז "שפות נוספות".
 - **תרגום קבצים שלמים:** PDF (גם סרוק), Word, מצגת, גיליון, ספר דיגיטלי (EPUB), דף אינטרנט שמור, כתוביות, טקסט או תמונה. גם כמה קבצים יחד, או תיקייה שלמה. העיצוב נשמר, ואפשר לייצא גם ל‑Word או לטבלה של שתי השפות.
 - **בחירת תוכנות:** תרגום בכל התוכנות, או רק באלה שרוצים.
 - **העתקת התרגום:** מסמנים אזור במסך, והעברית מועתקת להדבקה.
-- **עוד שפות, לפי בחירה:** רוסית, אוקראינית, צרפתית, ספרדית וגרמנית. מורידים מתוך התוכנה, בלשונית "שפות".
+- **עוד שפות, לפי בחירה:** רוסית, אוקראינית, צרפתית, ספרדית וגרמנית. מורידים מתוך התוכנה: "שפות ומילון" ואז "שפות נוספות".
+- **יידיש, ישר לעברית ובלי אינטרנט:** הורדה נפרדת של כ‑1GB, רק למי שצריך. נבנתה גם ללשון של בית המדרש: מילים מלשון הקודש, ראשי תיבות ומושגים. טקסט עברי נשאר כמו שהוא. מומלץ זיכרון של 8GB ומעלה. לשימוש לא מסחרי בלבד.
 
 ![לפני ואחרי](images/preview.png)
 
@@ -51,6 +52,8 @@
 
 אם ההורדה מתוך התוכנה נחסמת, מורידים כאן את הקובץ ובוחרים בתוכנה "התקנה מקובץ": [רוסית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/ru.zip), [אוקראינית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/uk.zip), [צרפתית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/fr.zip), [ספרדית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/es.zip), [גרמנית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/de.zip), [כתיבה מעברית לאנגלית](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/he.zip).
 
+יידיש מחולקת ל‑12 חלקים: [1](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.001), [2](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.002), [3](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.003), [4](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.004), [5](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.005), [6](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.006), [7](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.007), [8](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.008), [9](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.009), [10](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.010), [11](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.011), [12](https://github.com/Lev-Good/masach-ivri-releases/raw/main/packs/yi.zip.012). מורידים את כולם לתיקייה אחת, בלי לשנות את השמות, ובוחרים אחד מהם ב"התקנה מקובץ".
+
 ## מה לא יתורגם
 
 - תפריט התחל ומסך הנעילה.
@@ -62,7 +65,7 @@
 
 ## משהו לא עובד?
 
-בלשונית "מקשים והתנהגות" לוחצים על "דיווח על תקלה". ייפתח מייל עם הפרטים הטכניים, בלי טקסט מהמסך.
+ב"הגדרות" ואז "עזרה" לוחצים על "דיווח על תקלה". ייפתח מייל עם הפרטים הטכניים, בלי טקסט מהמסך.
 
 <details>
 <summary>בדיקה שהקובץ מקורי (SHA‑256)</summary>
