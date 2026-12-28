@@ -6,7 +6,7 @@
 
 ## [⬇ להורדת קובץ ההתקנה](https://github.com/Lev-Good/masach-ivri-releases/raw/main/MasachIvri-Setup.exe)
 
-גרסה 1.5.3, ‏28MB. ל‑Windows 10 (גרסה 2004 ומעלה) או Windows 11, ‏64 ביט.
+גרסה 1.6.0, ‏28MB. ל‑Windows 10 (גרסה 2004 ומעלה) או Windows 11, ‏64 ביט.
 
 [לסרטון הדגמה של 25 שניות](https://digital.levtov.uk/p/masach-ivri.html)
 
@@ -71,7 +71,7 @@
 <summary>בדיקה שהקובץ מקורי (SHA‑256)</summary>
 
 ```text
-da4ad6f50df7098c96a3d435593efd807b7b6afc67f306deb3f91cda684e1ceb
+e9d2324b463c6afa680a266743aa01d3c827368a18103d6f25823da8a47ffabc
 ```
 
 </details>
